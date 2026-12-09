@@ -1,3 +1,48 @@
+## [1.1.31](https://github.com/jakta-bdi/jakta/compare/1.1.30...1.1.31) (2026-12-09)
+
+### Dependency updates
+
+* **core-deps:** update dependency co.touchlab:kermit to v2.2.1 ([#1106](https://github.com/jakta-bdi/jakta/issues/1106)) ([fe9e2fd](https://github.com/jakta-bdi/jakta/commit/fe9e2fda7745acbfcae5edc4fd59d8c8ddbc84a1))
+* **deps:** update compose to v1.12.2 ([#974](https://github.com/jakta-bdi/jakta/issues/974)) ([6d5bcf9](https://github.com/jakta-bdi/jakta/commit/6d5bcf98e9a860b02c0263d2cd3c12eee9a129ed))
+* **deps:** update compose to v1.13.0 ([#1096](https://github.com/jakta-bdi/jakta/issues/1096)) ([d8b3c00](https://github.com/jakta-bdi/jakta/commit/d8b3c00a06253f1d9e4e7c267cdf1214c072c8db))
+* **deps:** update dependency @iconify/react to v6.0.5 ([#1102](https://github.com/jakta-bdi/jakta/issues/1102)) ([723c20c](https://github.com/jakta-bdi/jakta/commit/723c20c4faa1c16215f572f7c4d1fe31c32e4060))
+* **deps:** update dependency org.danilopianini.publish-on-central to v9.3.0 ([#1055](https://github.com/jakta-bdi/jakta/issues/1055)) ([9c1cd6b](https://github.com/jakta-bdi/jakta/commit/9c1cd6b05626bcff30fa354e996761a787252895))
+* **deps:** update dependency org.danilopianini.publish-on-central to v9.3.1 ([#1060](https://github.com/jakta-bdi/jakta/issues/1060)) ([9721473](https://github.com/jakta-bdi/jakta/commit/97214736ea1bb6f0be6f613b889018b126a41158))
+* **deps:** update dependency org.danilopianini.publish-on-central to v9.3.2 ([#1080](https://github.com/jakta-bdi/jakta/issues/1080)) ([89d6d84](https://github.com/jakta-bdi/jakta/commit/89d6d84b43c8eaaf1c6dc6dce780ea7172ada655))
+* **deps:** update dependency org.danilopianini.publish-on-central to v9.3.3 ([#1091](https://github.com/jakta-bdi/jakta/issues/1091)) ([c2fdb93](https://github.com/jakta-bdi/jakta/commit/c2fdb932964c9c7d02d7eb96a75446a8a9b94dc4))
+* **deps:** update dependency org.danilopianini.publish-on-central to v9.3.4 ([#1098](https://github.com/jakta-bdi/jakta/issues/1098)) ([1f59ae5](https://github.com/jakta-bdi/jakta/commit/1f59ae5e9e2d504b2b99aaf4cc69b559a1aa884c))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#1053](https://github.com/jakta-bdi/jakta/issues/1053)) ([ba11288](https://github.com/jakta-bdi/jakta/commit/ba11288d1232c89a0b049abfcd6bddc4c994e924))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#1089](https://github.com/jakta-bdi/jakta/issues/1089)) ([597e810](https://github.com/jakta-bdi/jakta/commit/597e81090718a04f21dea0b3db9fca147cb88163))
+* **deps:** update gradle to v9.9.0 ([#1058](https://github.com/jakta-bdi/jakta/issues/1058)) ([20760d0](https://github.com/jakta-bdi/jakta/commit/20760d01ada754b7a735fdc37347454c17268dc3))
+* **deps:** update gradle to v9.9.1 ([#1081](https://github.com/jakta-bdi/jakta/issues/1081)) ([03405b9](https://github.com/jakta-bdi/jakta/commit/03405b99a10482cecb631ee2c33d8fb1c86a3346))
+* **deps:** update gradle to v9.9.2 ([#1090](https://github.com/jakta-bdi/jakta/issues/1090)) ([4d18a0a](https://github.com/jakta-bdi/jakta/commit/4d18a0ae5d6d9ebcc0c4113854c6eed5a031546f))
+* **deps:** update gradle to v9.9.3 ([#1094](https://github.com/jakta-bdi/jakta/issues/1094)) ([2139a09](https://github.com/jakta-bdi/jakta/commit/2139a095ece8a1d1871a0238d4840a00aef3b51d))
+* **deps:** update node.js to 26.14 ([#1101](https://github.com/jakta-bdi/jakta/issues/1101)) ([e8176db](https://github.com/jakta-bdi/jakta/commit/e8176db48154eb4243cbe9ef75c8929da8a923c5))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1103](https://github.com/jakta-bdi/jakta/issues/1103)) ([391773d](https://github.com/jakta-bdi/jakta/commit/391773dcdc9834625beedf0b3bb8c5e708d24558))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.0 ([#1042](https://github.com/jakta-bdi/jakta/issues/1042)) ([93f1ba5](https://github.com/jakta-bdi/jakta/commit/93f1ba5288250795f767c8a756dc3c7bac197fcf))
+* **examples:** responsive, all-light showcase apps that work on phones ([#1061](https://github.com/jakta-bdi/jakta/issues/1061)) ([d639873](https://github.com/jakta-bdi/jakta/commit/d639873e47fc3d47f7e99810e71fef42cb6d5cd8))
+* **website:** a blog post about the Jakta mountain ([#1059](https://github.com/jakta-bdi/jakta/issues/1059)) ([4b5376e](https://github.com/jakta-bdi/jakta/commit/4b5376ef2dfb42e2204160e868b86b90f3c55bd0))
+* **website:** a home page that works on mobile ([#1057](https://github.com/jakta-bdi/jakta/issues/1057)) ([bf3392d](https://github.com/jakta-bdi/jakta/commit/bf3392d4a8cf4b3903e278b8c62789984c5b0cb8))
+* **website:** a modern social card for link previews ([#1051](https://github.com/jakta-bdi/jakta/issues/1051)) ([164b54e](https://github.com/jakta-bdi/jakta/commit/164b54e2262b65ca11fb528b92ccbf43f33fa21b))
+* **website:** documentation for JaKtA 1.x, releases section and Dokka API docs ([#953](https://github.com/jakta-bdi/jakta/issues/953)) ([245bf22](https://github.com/jakta-bdi/jakta/commit/245bf221bfc84548c259304a10aab15d5974a613))
+* **website:** drop the 1.1.30 patch post, as only feat and breaking releases get one ([#1043](https://github.com/jakta-bdi/jakta/issues/1043)) ([3b2c08b](https://github.com/jakta-bdi/jakta/commit/3b2c08b40f4fc27de34cedefea00ae4126f07bbc))
+* **website:** format the publications at build time instead of in the browser ([#1062](https://github.com/jakta-bdi/jakta/issues/1062)) ([2994b90](https://github.com/jakta-bdi/jakta/commit/2994b909f486713443ba177a4ba313ecb5474fed))
+* **website:** one palette for the site, a hero after the social card, consistent buttons, code and diagrams ([#1056](https://github.com/jakta-bdi/jakta/issues/1056)) ([47263b7](https://github.com/jakta-bdi/jakta/commit/47263b7929d6274dc4f2ee4b09051ca7941f24ad))
+* **website:** scroll once from the home section bar, load avatars from avatars.githubusercontent.com ([#1066](https://github.com/jakta-bdi/jakta/issues/1066)) ([745c0b8](https://github.com/jakta-bdi/jakta/commit/745c0b81bb2eae5a2b29659781dc930d8ab39cd8))
+
+### Build and continuous integration
+
+* build branches and pull requests on Ubuntu only, and every OS on main before releasing ([#1041](https://github.com/jakta-bdi/jakta/issues/1041)) ([a3a3792](https://github.com/jakta-bdi/jakta/commit/a3a37926badded683f2d872fab83a697d8ce0305))
+* **deps:** update actions/setup-java action to v6 ([#1044](https://github.com/jakta-bdi/jakta/issues/1044)) ([84b04ad](https://github.com/jakta-bdi/jakta/commit/84b04ad9d68fca29f2fe3150018698dd543cbac1))
+* **deps:** update actions/setup-node action to v7.2.0 ([#1097](https://github.com/jakta-bdi/jakta/issues/1097)) ([426331e](https://github.com/jakta-bdi/jakta/commit/426331ec630d19f6b8110e53da15a67cdb4d4461))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#1088](https://github.com/jakta-bdi/jakta/issues/1088)) ([b45fe2a](https://github.com/jakta-bdi/jakta/commit/b45fe2a4e4e233f918aff4567a0875ee8520000e))
+* **renovate:** no JDK bumps in the workflows ([#1052](https://github.com/jakta-bdi/jakta/issues/1052)) ([79c619e](https://github.com/jakta-bdi/jakta/commit/79c619e1108b583cef17ce7e4a369e840f76532f))
+* **website:** build the API docs from main instead of the latest release tag ([#1067](https://github.com/jakta-bdi/jakta/issues/1067)) ([c6cc385](https://github.com/jakta-bdi/jakta/commit/c6cc3859254f1a2a37056bd56031deb8eeb2de59))
+* **website:** label the API docs with the latest release version ([#1068](https://github.com/jakta-bdi/jakta/issues/1068)) ([6eb86a7](https://github.com/jakta-bdi/jakta/commit/6eb86a7ecbea48ae6e8b4faf8e4998b6fd7636eb))
+
 ## [1.1.30](https://github.com/jakta-bdi/jakta/compare/1.1.29...1.1.30) (2026-11-05)
 
 ### Dependency updates
