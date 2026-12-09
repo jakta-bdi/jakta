@@ -6,7 +6,7 @@ kermit = "2.2.1"
 kotlin = "2.4.21"
 alchemist = "43.1.5"
 tuprolog = "2.0.9"
-publish-central = "9.3.4"
+publish-central = "9.3.5"
 
 
 [libraries]
